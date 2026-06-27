@@ -1,0 +1,20 @@
+{
+  "name": "blog-platform-giridharan",
+  "version": "1.0.0",
+  "description": "Full-stack blog platform with authentication, posts, comments, and JSON database storage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "verify": "node verify.js"
+  },
+  "keywords": [
+    "blog",
+    "rest-api",
+    "comments",
+    "authentication"
+  ],
+  "author": "Giridharan",
+  "license": "MIT" 
+  
+}

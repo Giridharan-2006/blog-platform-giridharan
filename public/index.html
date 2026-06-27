@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en"> 
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giridharan Blog Platform</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Computer Science and Engineering</p>
+        <h1>Giridharan's Blog Platform</h1>
+      </div>
+      <div class="session">
+        <span id="sessionLabel">Guest</span>
+        <button id="logoutBtn" class="ghost hidden" type="button">Logout</button>
+      </div>
+    </header>
+
+
+    <main class="layout">
+      <section class="panel auth-panel" aria-label="Account">
+        <div class="tabs">
+          <button class="tab active" data-auth-tab="login" type="button">Login</button>
+          <button class="tab" data-auth-tab="register" type="button">Register</button>
+        </div>
+
+        <form id="loginForm" class="form">
+          <label>
+            Email
+            <input name="email" type="email" value="giridharan@example.com" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" value="giridharan123" required />
+          </label>
+          <button type="submit">Login</button>
+        </form>
+
+        <form id="registerForm" class="form hidden">
+          <label>
+            Name
+            <input name="name" type="text" placeholder="Giridharan" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <input name="password" type="password" minlength="6" required />
+          </label>
+          <button type="submit">Create Account</button>
+        </form>
+
+        <p id="authMessage" class="message"></p>
+      </section>
+
+      <section class="panel editor-panel" aria-label="Post editor">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">Create, edit, delete</p>
+            <h2 id="editorTitle">New Blog Post</h2>
+          </div>
+          <button id="cancelEditBtn" class="ghost hidden" type="button">Cancel Edit</button>
+        </div>
+
+        <form id="postForm" class="form">
+          <label>
+            Title
+            <input name="title" type="text" placeholder="Enter post title" required />
+          </label>
+          <label>
+            Content
+            <textarea name="content" rows="7" placeholder="Write your post..." required></textarea>
+          </label>
+          <button type="submit">Publish Post</button>
+        </form>
+        <p id="postMessage" class="message"></p>
+      </section>
+
+      <section class="feed" aria-label="Blog posts">
+        <div class="feed-header">
+          <div>
+            <p class="eyebrow">REST API powered feed</p>
+            <h2>Posts and Comments</h2>
+          </div>
+          <button id="refreshBtn" class="ghost" type="button">Refresh</button>
+        </div>
+        <div id="posts"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
